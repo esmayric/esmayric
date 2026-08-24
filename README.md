@@ -54,39 +54,6 @@ My main interests are **.NET, Node.js, React, React Native, REST APIs, databases
 
 ---
 
-## 📌 Featured Project
-
-### 🍽️ Gurmia — Full-Stack Food Ordering Application
-
-A full-stack food ordering application built with **React, Node.js, Express, and MySQL**.
-
-**Highlights:**
-
-- JWT authentication
-- Role-based admin authorization
-- Product and category management
-- Shopping cart and ordering
-- Order history
-- Order-time price preservation
-- Admin order management
-- MySQL transactions and connection pooling
-
-🔗 [View Repository](https://github.com/esmayric/food-ordering)
-
----
-
-## 🌱 Currently Improving
-
-- Advanced .NET backend development
-- REST API architecture
-- React & React Native
-- Database design
-- Testing
-- Docker
-- Clean Architecture & SOLID
-
----
-
 ## 📫 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-esmayric-181717?style=for-the-badge&logo=github)](https://github.com/esmayric)
